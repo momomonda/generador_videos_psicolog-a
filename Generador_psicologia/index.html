@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Psychology 16:9 - Datos Psicológicos</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <h1>
+        Psicología Lujo 16:9
+        <span class="badge">Gold ZIP</span>
+      </h1>
+
+      <div>
+        <label for="jsonInput">Lote de Datos Psicológicos (JSON):</label>
+        <textarea id="jsonInput">[
+  {
+    "etiqueta": "PSICOLOGÍA OSCURA #1",
+    "titulo": "EFECTO CAMALEÓN",
+    "dato": "Si alguien imita tus gestos o tu postura mientras hablan, es una señal subconsciente de que le agradas."
+  },
+  {
+    "etiqueta": "PSICOLOGÍA OSCURA #2",
+    "titulo": "LA REGLA DE LOS 3 SEGUNDOS",
+    "dato": "Cuando alguien te mira fijamente más de 3 segundos sin apartar la vista, siente atracción o te ve como amenaza."
+  }
+]</textarea>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="channelHandle">Tu Usuario / Marca:</label>
+          <input type="text" id="channelHandle" value="@MenteMaestraTV" />
+        </div>
+        <div>
+          <label for="secondsInput">Duración por Video (seg):</label>
+          <input type="number" id="secondsInput" value="9" min="6" max="20" />
+        </div>
+      </div>
+
+      <div>
+        <label for="ctaInput">Llamado a la acción final:</label>
+        <input type="text" id="ctaInput" value="Guarda este video antes de olvidarlo 🔖✨" />
+      </div>
+
+      <div class="progress-box">
+        <div class="progress-header">
+          <span id="batchCounter">Listo para generar</span>
+          <span id="batchPercent">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="batchProgressBar"></div>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button class="btn-secondary" id="btnPreview">Vista Previa (Dato #1)</button>
+        <button class="btn-primary" id="btnStartBatch">Generar y Descargar Lote en ZIP</button>
+      </div>
+    </div>
+
+    <div class="preview-wrapper">
+      <div class="rec-badge hidden" id="recBadge">● GRABANDO LOTE</div>
+      <canvas id="psychCanvas" width="1920" height="1080"></canvas>
+    </div>
+  </div>
+
+  <script src="JS/app.js"></script>
+</body>
+</html>
